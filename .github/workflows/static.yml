@@ -26,11 +26,11 @@ jobs:
         with:
           ref: allwpilib-release
           path: allwpilib/docs/release
-      - name: Install beta
+      - name: Install 2027
         uses: ./.github/actions/install-docs
         with:
-          ref: allwpilib-beta
-          path: allwpilib/docs/beta
+          ref: allwpilib-2027
+          path: allwpilib/docs/2027
       - name: Install development
         uses: ./.github/actions/install-docs
         with:
