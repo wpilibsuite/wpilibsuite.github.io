@@ -1,0 +1,26 @@
+var classwpi_1_1_robot_controller =
+[
+    [ "RobotController", "classwpi_1_1_robot_controller.html#a590dc455bfe6da27ec8149f66394a910", null ],
+    [ "GetBatteryVoltage", "classwpi_1_1_robot_controller.html#a7e1ee8370b0b6b9084f4264774dd5eed", null ],
+    [ "GetBrownoutCount", "classwpi_1_1_robot_controller.html#a72c74faa05c4faf8ea0e4f36e7ba8bba", null ],
+    [ "GetCANBusMode", "classwpi_1_1_robot_controller.html#ad5a098a4f92d972c66c315bb6e851be0", null ],
+    [ "GetCANStatus", "classwpi_1_1_robot_controller.html#a3c9ce51850f34183a46534253535eb17", null ],
+    [ "GetCommsDisableCount", "classwpi_1_1_robot_controller.html#a86415d08f56d1767f4c757e5136f54f2", null ],
+    [ "GetCPUTemp", "classwpi_1_1_robot_controller.html#ad5314ebf0184e804886b98f08ef16673", null ],
+    [ "GetCPUUtilization", "classwpi_1_1_robot_controller.html#a9bc4aa06eef854c3db3db3787c365798", null ],
+    [ "GetCurrent3V3", "classwpi_1_1_robot_controller.html#af5b848c6ed7467b497913f6719e9b9c6", null ],
+    [ "GetEnabled3V3", "classwpi_1_1_robot_controller.html#af19eb812e7d83580920b889ecaeeafcb", null ],
+    [ "GetFaultCount3V3", "classwpi_1_1_robot_controller.html#a9e7e65f76e8bfedfea0cc2304d6b858b", null ],
+    [ "GetMonotonicTime", "classwpi_1_1_robot_controller.html#aafcfb14e1166a3b6cc6ed9392e2949e6", null ],
+    [ "GetRAMAvailable", "classwpi_1_1_robot_controller.html#a9aaf929a1b27ecf8f91ed6e68cc81f3d", null ],
+    [ "GetSerialNumber", "classwpi_1_1_robot_controller.html#a801945349a42aed187191215a0179d8c", null ],
+    [ "GetStorageAvailable", "classwpi_1_1_robot_controller.html#aecdac565057b00a2a04c2bdc3908f148", null ],
+    [ "GetTeamNumber", "classwpi_1_1_robot_controller.html#aa4a082e26102780ff57d99956d39fab6", null ],
+    [ "GetTime", "classwpi_1_1_robot_controller.html#a65a623119d1887856e56620fb3857604", null ],
+    [ "IsBrownedOut", "classwpi_1_1_robot_controller.html#ab7d0bfd3f99aaadaddaa7b04b9a638ab", null ],
+    [ "IsSysActive", "classwpi_1_1_robot_controller.html#a21bbb994914d9f35cda3d100298cf040", null ],
+    [ "IsSystemTimeValid", "classwpi_1_1_robot_controller.html#a2e79e1c79c041a96096cfc2c1097aa4c", null ],
+    [ "SetBrownoutVoltages", "classwpi_1_1_robot_controller.html#aa885fde06a8ade3f44ac0a16cda7c682", null ],
+    [ "SetCANBusMode", "classwpi_1_1_robot_controller.html#ac4bf83856fc6e7f895b18ec68e548aad", null ],
+    [ "SetTimeSource", "classwpi_1_1_robot_controller.html#adc42114d9ddb0fa3afa44955a365f88f", null ]
+];
