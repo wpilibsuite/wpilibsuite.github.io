@@ -22,4 +22,7 @@ runs:
         mkdir -p ${{ inputs.path }}
         mv tmp/${{ inputs.ref }}/javadoc ${{ inputs.path }}/java
         mv tmp/${{ inputs.ref }}/doxygen/html ${{ inputs.path }}/cpp
+        if [ -f "tmp/${{ inputs.ref }}/compatibility_matrix.html" ]; then
+          cp "tmp/${{ inputs.ref }}/compatibility_matrix.html" "${{ inputs.path }}/compatibility_matrix.html"
+        fi
         rm -rf tmp
